@@ -1,1 +1,1 @@
-Welcome to the awesome-aws wiki! MDr
+Welcome to the awesome-aws wiki!
